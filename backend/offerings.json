@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-01",
+  "checked": "2026-12-02",
   "courses": {
     "CS61A": {
       "terms": [
@@ -428,9 +428,133 @@
         ]
       ],
       "prereq_text": "DATA C8 or STAT 20 with a C- or better, or Pass; and COMPSCI 61A, COMPSCI/DATA C88C, or ENGIN 7 with a C- or better, or Pass; Corequisite: MATH 54, 56, 110, ELENG 66, PHYSICS 89 or equivalent linear algebra (C- or better, or Pass, required if completed prior to Data C100).",
-      "description": "In this course, students will explore the data science lifecycle, including question formulation, data collection and cleaning, exploratory data analysis and visualization, statistical inference and prediction​, and decision-making.​ This class will focus on quantitative critical thinking​ and key p.",
+      "description": "In this course, students will explore the data science lifecycle, including question formulation, data collection and cleaning, exploratory data analysis and visualization, statistical inference and prediction\u200b, and decision-making.\u200b This class will focus on quantitative critical thinking\u200b and key p.",
       "class_hours": 5.0,
       "source": "https://www2.eecs.berkeley.edu/Courses/CSC100/"
+    },
+    "CS36": {
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "prereqs": [],
+      "prereq_text": "Prerequisite satisfied Concurrently: Participating in the CS Scholars program, and concurrently taking COMPSCI 61A.",
+      "description": "Computer Science 36 is a seminar for CS Scholars who are concurrently taking CS61A: The Structure and Interpretation of Computer Programs.",
+      "class_hours": 2.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/CS36/"
+    },
+    "CS39": {
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "prereqs": [],
+      "prereq_text": "Priority given to freshmen and sophomores.",
+      "description": "Freshman and sophomore seminars offer lower division students the opportunity to explore an intellectual topic with a faculty member and a group of peers in a small-seminar setting.",
+      "class_hours": 3.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/CS39/"
+    },
+    "CS84": {
+      "terms": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "prereqs": [],
+      "prereq_text": "At discretion of instructor.",
+      "description": "Sophomore seminars are small interactive courses offered by faculty members in departments all across the campus. Sophomore seminars offer opportunity for close, regular intellectual contact between faculty members and students in the crucial second year.",
+      "class_hours": 3.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/CS84/"
+    },
+    "CS194": {
+      "terms": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "prereqs": [],
+      "prereq_text": "Consent of instructor.",
+      "description": "Topics will vary semester to semester. See the Computer Science Division announcements.",
+      "class_hours": 4.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/CS194/"
+    },
+    "CS198": {
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "prereqs": [],
+      "prereq_text": "2.0 GPA or better; 60 units completed.",
+      "description": "Group study of selected topics in Computer Sciences, usually relating to new developments.",
+      "class_hours": 4.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/CS198/"
+    },
+    "ELENG24": {
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "prereqs": [],
+      "prereq_text": "",
+      "description": "The Freshman Seminar Program has been designed to provide new students with the opportunity to explore an intellectual topic with a faculty member in a small seminar setting.",
+      "class_hours": 1.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/EE24/"
+    },
+    "ELENG39": {
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "prereqs": [],
+      "prereq_text": "Priority given to freshmen and sophomores.",
+      "description": "Freshman and sophomore seminars offer lower division students the opportunity to explore an intellectual topic with a faculty member and a group of peers in a small-seminar setting.",
+      "class_hours": 4.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/EE39/"
+    },
+    "ELENG84": {
+      "terms": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "prereqs": [],
+      "prereq_text": "At discretion of instructor.",
+      "description": "Sophomore seminars are small interactive courses offered by faculty members in departments all across the campus. Sophomore seminars offer opportunity for close, regular intellectual contact between faculty members and students in the crucial second year.",
+      "class_hours": 6.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/EE84/"
+    },
+    "ELENG98": {
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "prereqs": [],
+      "prereq_text": "",
+      "description": "Group study of selected topics in electrical engineering, usually relating to new developments.",
+      "class_hours": 4.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/EE98/"
+    },
+    "ELENG194": {
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "prereqs": [],
+      "prereq_text": "Consent of instructor.",
+      "description": "Topics will vary semester to semester. See the Electrical Engineering announcements.",
+      "class_hours": 4.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/EE194/"
+    },
+    "ELENG198": {
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "prereqs": [],
+      "prereq_text": "2.0 GPA or better; 60 units completed.",
+      "description": "Group study of selected topics in electrical engineering, usually relating to new developments.",
+      "class_hours": 4.0,
+      "source": "https://www2.eecs.berkeley.edu/Courses/EE198/"
     }
   }
 }
